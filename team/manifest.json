@@ -182,8 +182,8 @@
   },
   {
    "path": "index.template.html",
-   "bytes": 11314,
-   "sha256": "f0eea55d35e6534b2f110f806e4455714099e5475f5927b3644a128f38d05350"
+   "bytes": 11251,
+   "sha256": "561f603ba3efdb32ae79add9fbca5e011215e95c7ca38760c0d24af26942c116"
   },
   {
    "path": "make-manifest.mjs",
@@ -202,8 +202,8 @@
   },
   {
    "path": "site.css",
-   "bytes": 35141,
-   "sha256": "d9b49219c4a73617dccd69be32e512ed8479f25d1481b7c55c40c0808a45c787"
+   "bytes": 35377,
+   "sha256": "2bb46c99e236444f3aa1ba6c106e7f9c0dd22923f958d2a6eab17c3f87c1a6e2"
   },
   {
    "path": "site.js",
